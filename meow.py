@@ -5,7 +5,7 @@ from yt_dlp import YoutubeDL
 
 
 
-#It would be nice to make a class that does this shit but later :)
+#It would be nice to make a clas that does this shit but later :)
 # It downloads an MP3 song for now, make it also to download the image of the video 
 # it will be cool and badss  ;dd
 def download_song(url, path_to_save, embed_image=True):
